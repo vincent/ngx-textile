@@ -1,4 +1,4 @@
-import { Component, OnInit, computed, inject, signal } from '@angular/core';
+import { Component, OnInit, computed, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { DomSanitizer } from '@angular/platform-browser';
 
 import { NgxTextileService } from '../../../ngx-textile/src/public-api';
@@ -30,6 +30,7 @@ import { NgxTextileService } from '../../../ngx-textile/src/public-api';
       }
     }
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <h1><a href="https://github.com/vincent/ngx-textile#readme">Ngx-textile</a></h1>
 
