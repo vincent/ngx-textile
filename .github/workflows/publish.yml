@@ -3,11 +3,6 @@ on:
   release:
     types: [created]
   workflow_dispatch:
-    inputs:
-      project_name:
-        description: 'Enter the project name'
-        required: true
-        type: string
 
 jobs:
   build:
@@ -20,11 +15,11 @@ jobs:
       # Setup .npmrc file to publish to npm
       - uses: actions/setup-node@v4
         with:
-          node-version: '20.x'
+          node-version-file: .nvmrc
           registry-url: 'https://registry.npmjs.org'
       - run: npm ci
       - run: npm run build
-      - run: cd dist/${{ inputs.project_name }}
       - run: npm publish --provenance --access public
+        working-directory: dist/ngx-textile
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
