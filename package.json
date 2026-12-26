@@ -32,7 +32,6 @@
     "@angular/router": "^22.3.4",
     "@types/jest": "^30.0.0",
     "jest": "^30.5.2",
-    "jest-environment-jsdom": "^30.5.2",
     "ng-packagr": "^22.3.0",
     "typescript": "~6.0.3"
   }

@@ -28,7 +28,8 @@
           "builder": "@angular-builders/jest:run",
           "options": {
             "tsConfig": "tsconfig.spec.json",
-            "zoneless": false
+            "zoneless": false,
+            "testEnvironment": "jest-preset-angular/environments/jest-jsdom-env"
           }
         }
       }
